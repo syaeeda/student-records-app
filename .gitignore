@@ -1,0 +1,15 @@
+# Environment variables (NEVER commit these!)
+.env
+
+# Node modules
+node_modules/
+npm-debug.log
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
